@@ -20,7 +20,7 @@
             background-color: #38bdf8;
             background-image: radial-gradient(#bae6fd 15%, transparent 15%);
             background-size: 30px 30px;
-            overflow-x: hidden;
+            overflow-x: clip;
             scroll-behavior: smooth;
         }
 
@@ -46,13 +46,13 @@
         .legal-footer { background-color: #1e293b; color: #94a3b8; padding: 40px 20px; text-align: center; }
         .legal-footer a { color: #fde047; cursor: pointer; font-weight: bold; margin: 0 15px; transition: color 0.2s; }
         .legal-footer a:hover { color: #fff; }
+            header.site-header { position: sticky; top: 0; z-index: 100; }
+        section[id], main[id] { scroll-margin-top: 96px; }
     </style>
 </head>
 <body class="text-slate-800 antialiased">
-    </div>
-    </div>
 
-    <header class="bg-yellow-400 border-b-4 border-slate-800 py-4 px-6 sticky top-0 z-50 shadow-md">
+    <header class="site-header bg-yellow-400 border-b-4 border-slate-800 py-4 px-6 sticky top-0 z-50 shadow-md">
         <div class="relative max-w-7xl mx-auto flex justify-between items-center">
             <h1 class="text-3xl font-black text-slate-800">Think<span class="text-blue-600">Fun</span> 🎮</h1>
             <nav class="hidden md:flex gap-6 font-bold" aria-label="ניווט ראשי">
